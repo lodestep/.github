@@ -13,6 +13,5 @@ Lodestep builds a plan around your real week and gives you one step at a time. I
 | [Website](https://lodestep.onrender.com) | The app, in your browser |
 | [community](https://github.com/lodestep/community) | Questions, feedback and ideas |
 | [desktop](https://github.com/lodestep/desktop) | Desktop wrapper releases (unsigned, not yet verified by us) |
-| [YouTube](https://www.youtube.com/@Lodestep) | Videos |
 
 The product repository is private for now.
